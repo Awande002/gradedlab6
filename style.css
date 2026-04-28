@@ -1,0 +1,21 @@
+fieldset{
+    display: flex;
+    flex-direction: column;
+    width: 490px;
+    justify-content: center;
+}
+input{
+    width: 300px;
+    margin-left: auto;
+    border: none;
+    background-color: blue;
+    height: 24px;
+}
+input[type="submit"]{
+    display: flex;
+   margin-left: auto;
+   width: 80px;
+   height: 30px;
+   color: white;
+   border-radius: 10%;
+}
